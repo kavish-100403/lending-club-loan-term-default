@@ -35,8 +35,9 @@ ATE = P(Default = 1 | do(Term = 60 months)) − P(Default = 1 | do(Term = 36 mon
 ├── FDS_Final_Project_Rajpopat_Shah_Wang.ipynb   full analysis (code, results, write-up)
 ├── FDS_Final_Project_Rajpopat_Shah_Wang.pdf     PDF version of the notebook
 ├── data/
-│   ├── loans_sample.csv                         10,000-loan analysis sample
-│   └── raw/                                     place for the raw Kaggle file (not included)
+│   ├── lending_club_2012_2013.csv.gz            extract of the Kaggle file used by the notebook
+│   ├── loans_sample.csv                         10,000-loan analysis sample (made in Section 5)
+│   └── raw/                                     place for the full Kaggle file (not included, not needed)
 ├── environment.yml                              conda environment
 └── proposal/                                    project proposal
 ```
@@ -50,7 +51,7 @@ ATE = P(Default = 1 | do(Term = 60 months)) − P(Default = 1 | do(Term = 36 mon
    jupyter lab
    ```
 2. Open `FDS_Final_Project_Rajpopat_Shah_Wang.ipynb` and run all cells (about 5 minutes).
-3. Only the first cell of Section 5 needs the raw Kaggle file (see `data/raw/README.md`). Without it, skip Section 5: Section 6 onward reads `data/loans_sample.csv`.
+3. All data needed is in `data/`. The full 1.6 GB Kaggle file is not needed: Section 5 reads `data/lending_club_2012_2013.csv.gz`, the 8 columns and 2012–2013 loans we use (see `data/raw/README.md`).
 
 ## Data source and reference
 
