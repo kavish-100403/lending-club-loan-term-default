@@ -1,0 +1,23 @@
+# Raw Lending Club file (1.6 GB) - download it from Kaggle, see README
+data/raw/*
+!data/raw/README.md
+
+# Local working files (kept on disk, not part of the repository)
+drafts/
+results/
+step_notebooks/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.zip
+~$*
+
+# Instructor's course material (kept locally, not published)
+course_instructions/
